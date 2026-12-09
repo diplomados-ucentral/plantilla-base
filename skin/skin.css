@@ -543,3 +543,9 @@ h1, h2, h3, h4, .ova-screen__title { font-family: var(--font-display); }
 .ova-empar__item { border-radius: 0 14px 0 14px; }
 .ova-quiz__opt { border-radius: 0 14px 0 14px; }
 .ova-quiz__opt-letter { border-radius: 0 10px 0 10px; }
+
+/* Menú colapsado: el motor oculta el número de cada ítem al colapsar y el ícono va dentro de él; se
+   devuelve, como en las pieles de andina, scala-learning y upanamericana, y los sub-ítems de sección no
+   van en la barra angosta (el menú colapsado quedaba vacío; reporte del arquitecto, 2026-12-08). */
+[data-sidebar-collapsed="true"] .ova-sidebar__menu-item .num { display: grid !important; place-items: center; }
+[data-sidebar-collapsed="true"] .ova-sidebar__menu-item[data-tipo="seccion"] { display: none !important; }
